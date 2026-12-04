@@ -2,25 +2,33 @@
 
 A mobile-friendly village and district development simulation prototype.
 
-## MVP features
-- Interactive village planning board
-- Build roads, houses, shops, schools, health centres, water facilities, internet towers, farms, parks, solar plants and markets
-- Village treasury, population, jobs, happiness and infrastructure indicators
-- Monthly simulation with income and expenses
-- Regular election and by-election simulation
-- Candidate nomination, fictional polling, vote counting and result declaration
-- Vacant-seat event to trigger a by-election
-- Save/load progress in browser local storage
+## Current prototype
+- Fictional village planning board with roads, homes, shops, schools, health centres, water, internet towers, farms, parks, solar and markets
+- Village treasury, population, employment, happiness and infrastructure indicators
+- Monthly income and expense simulation
+- Multiple villages managed in one district, with separate village progress snapshots
+- Real-world place search in India using OpenStreetMap Nominatim
+- Interactive street map and Esri World Imagery satellite layer
+- OpenStreetMap reference import for visible road lines and building footprints via Overpass
+- Place planned development assets at real-world map coordinates
+- Regular village elections, by-elections after a seat becomes vacant, fictional vote counts, election history and no-confidence motion
+- Local save/load in browser storage
 
 ## Run
-Open [index.html](./index.html) in a modern browser. No build step is required.
+Open [index.html](./index.html) in a modern browser with an internet connection. Map features load from external providers.
 
-## Important
-The current map is a fictional planning board, not a real satellite map. Real village selection, licensed satellite imagery, road/building import and 3D terrain are planned for later versions. Election outcomes and political events are fictional game simulation data, not real election results.
+## Map and data notes
+The real map view is a location/planning reference, not a live satellite feed. Satellite imagery is provided by Esri and is subject to Esri's terms and attribution requirements. OpenStreetMap data is © OpenStreetMap contributors and is available under the ODbL. Nominatim and Overpass are community services with usage policies; avoid bulk or high-frequency requests. Imported OSM roads/buildings are a visual reference layer and are not yet converted into editable 3D terrain or a complete cadastral model. Coverage and accuracy vary by village.
+
+## Important limitations
+- The current build board is 2D and fictional; the real map view is a separate geospatial planning layer.
+- Placed real-map assets are saved as proposed project markers, not construction permits or real-world changes.
+- Election results, candidates, voter counts and political events are fictional game simulation data, not actual election results.
+- There is no real-time satellite imagery, live citizen data, online multiplayer, or native Android package yet.
 
 ## Roadmap
-1. Real-world village search and licensed map imagery/data
-2. Accurate road/building import and editable 3D terrain
-3. Citizen, business, agriculture and transport simulation
-4. District-wide multi-village management
-5. 3D game engine client
+1. Convert imported geospatial features into editable village plots and 3D terrain
+2. Add richer citizen, household, business, agriculture, transport and utility simulations
+3. Add district-level budgets, inter-village roads and shared services
+4. Expand governance: ward seats, terms, nomination rules, re-election and election calendar
+5. Build a full 3D client and package for Android/PC
